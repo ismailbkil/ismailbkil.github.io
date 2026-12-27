@@ -2,7 +2,7 @@
 <html lang="it"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy e note legali | Olive Lane Goods</title>
-<meta name="description" content="Planner stampabili e fogli Excel in italiano: budget, menu settimanale, pulizie, agenda 2027, matrimonio, studio. Download immediato su Etsy e Gumroad.">
+<meta name="description" content="Planner stampabili e fogli Excel in italiano e in inglese: budget, menu settimanale, pulizie, agenda 2027, matrimonio, studio. Download immediato su Etsy e Gumroad.">
 <meta property="og:title" content="Olive Lane Goods · Planner stampabili in italiano">
 <meta property="og:description" content="Budget, menu, pulizie, agenda 2027, matrimonio e altro: scarichi subito e stampi a casa.">
 <meta property="og:image" content="https://i.etsystatic.com/69605740/r/il/0f3c76/9098358225/il_570xN.9098358225_pz4i.jpg">
@@ -79,7 +79,7 @@ section{padding:84px 0 0}
 .tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 .tile{background:var(--paper);border-radius:20px;overflow:hidden;text-align:left;box-shadow:var(--sh);transition:transform .25s,box-shadow .25s}
 .tile:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(43,42,37,.14)}
-.ti{display:block;aspect-ratio:4/3;overflow:hidden;background:#ece6d6}.ti img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.ti{display:block;aspect-ratio:1;overflow:hidden;background:#ece6d6}.ti img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .tile:hover .ti img{transform:scale(1.06)}
 .tt{display:block;padding:14px 16px 16px}.tt b{display:block;font-size:1rem}.tt small{color:var(--soft);font-size:.82rem}
 @media(max-width:1000px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -100,7 +100,7 @@ select{font:inherit;font-size:.95rem;background:var(--paper);border:1.5px solid 
 .card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(43,42,37,.14)}
 .card.hide{display:none}
 .ph{position:relative;display:block;width:100%;background:#ece6d6;overflow:hidden}
-.ph img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;transition:transform .5s}
+.ph img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;transition:transform .5s}
 .card:hover .ph img{transform:scale(1.04)}
 .qv{position:absolute;left:50%;bottom:14px;transform:translate(-50%,8px);opacity:0;background:rgba(43,42,37,.88);color:#fff;font-size:.82rem;font-weight:700;padding:7px 14px;border-radius:999px;transition:all .25s;white-space:nowrap}
 .card:hover .qv,.ph:focus-visible .qv{opacity:1;transform:translate(-50%,0)}
@@ -152,12 +152,29 @@ dialog::backdrop{background:rgba(30,32,24,.55);backdrop-filter:blur(3px)}
 .bcard .act{display:flex;flex-wrap:wrap;gap:10px}
 @media(max-width:960px){.bund{grid-template-columns:1fr}}
 @media(max-width:560px){.bcard{grid-template-columns:1fr}.bi img{aspect-ratio:1}}
+/* v5 image system */
+.ti,.ph,.feat .pic,.bi{background:linear-gradient(160deg,#f1ece0,#e7e0cf)!important;display:flex!important;align-items:center;justify-content:center;padding:16px;box-sizing:border-box;overflow:hidden}
+.ti{aspect-ratio:1}.ph{aspect-ratio:1}.feat .pic{aspect-ratio:16/10}.bi{align-self:stretch;min-height:100%}
+.ti img,.ph img,.feat .pic>img,.bi img{width:auto!important;height:auto!important;max-width:100%;max-height:100%;aspect-ratio:auto!important;object-fit:contain!important;border-radius:10px;box-shadow:0 8px 22px rgba(43,42,37,.16)}
+.badge{left:auto!important;right:12px}
+.show .m2,.float{display:none!important}
+.show .m1{width:38%;left:-6%;bottom:-10%}
+.band>*:last-child{padding:14px 10px}
+.trust b{white-space:nowrap;font-size:.9rem}.trust div{padding:14px 14px}
+.save b,.save s{white-space:nowrap}
+.bcard{grid-template-columns:42% 1fr}
+@media(max-width:1100px){.bund{grid-template-columns:1fr}}
+@media(max-width:560px){.bcard{grid-template-columns:1fr}.bi{aspect-ratio:4/3;min-height:0}}
+.tiles{display:flex!important;flex-wrap:wrap;justify-content:center}
+.tile{flex:0 0 calc((100% - 64px)/5)}
+@media(max-width:1000px){.tile{flex-basis:calc((100% - 32px)/3)}}
+@media(max-width:600px){.tile{flex-basis:calc((100% - 16px)/2)}}
 /* duo */
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .feat{background:var(--paper);border-radius:24px;overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
-.feat .pic{aspect-ratio:16/10;overflow:hidden;background:#ece6d6}.feat .pic>img{width:100%;height:100%;object-fit:cover}
+.feat .pic{aspect-ratio:16/9;overflow:hidden;background:#ece6d6}.feat .pic>img{width:100%;height:100%;object-fit:contain}
 .tees{display:grid;grid-template-columns:1fr 1fr;height:100%}.tees img{width:100%;height:100%;object-fit:cover;background:#fff}
-.feat .txt{padding:26px 28px 30px}.feat h3{font-size:2rem;color:var(--deep)}.feat p{color:var(--soft);margin:10px 0 20px}
+.quad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.quad .feat h3{font-size:1.6rem}.quad .feat .txt{padding:20px 20px 24px;display:flex;flex-direction:column;flex:1}.quad .feat .btn{margin-top:auto;align-self:flex-start}@media(max-width:1000px){.quad{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.quad{grid-template-columns:1fr}}.feat .txt{padding:26px 28px 30px}.feat .kick{display:inline-block;font-size:.72rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}.feat h3{font-size:2rem;color:var(--deep)}.feat p{color:var(--soft);margin:10px 0 20px}
 @media(max-width:800px){.duo{grid-template-columns:1fr}}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;counter-reset:s}
@@ -195,10 +212,10 @@ footer a{color:#cfc9b9;text-decoration:none;font-size:.93rem}footer a:hover{colo
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 </style></head><body>
-<div class="ann"><span>Download immediato</span>·<span>Tutto in italiano</span>·<span>Pagamento sicuro su Etsy e Gumroad</span></div>
+<div class="ann"><span>Download immediato</span>·<span>Stampi a casa quante volte vuoi</span>·<span>Pagamento sicuro su Etsy e Gumroad</span></div>
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html"><img src="https://image.spreadshirtmedia.net/image-server/v1/users/216163281,width=300,height=300" alt=""><span><b>Olive Lane</b><small>GOODS</small></span></a>
-<nav><a href="index.html#negozio">Negozio</a><a href="index.html#pacchetti">Pacchetti</a><a href="index.html#come">Come funziona</a><a href="index.html#faq">Domande</a></nav>
+<nav><a href="index.html#negozio">Negozio</a><a href="index.html#pacchetti">Pacchetti</a><a href="index.html#notion">Notion</a><a href="index.html#extra">Ebook</a><a href="index.html#come">Come funziona</a><a href="index.html#faq">Domande</a></nav>
 <a class="btn" href="index.html#negozio">Scopri i planner</a>
 </div></header>
 <main class="wrap" style="max-width:780px;padding-top:60px">
@@ -218,8 +235,8 @@ footer a{color:#cfc9b9;text-decoration:none;font-size:.93rem}footer a:hover{colo
 <footer><div class="wrap">
 <div class="fg">
 <div><a class="brand" href="index.html"><img src="https://image.spreadshirtmedia.net/image-server/v1/users/216163281,width=300,height=300" alt=""><span><b>Olive Lane</b><small>GOODS</small></span></a>
-<p>Planner stampabili e fogli Excel in italiano, semplici ed eleganti, per organizzare casa, soldi e tempo.</p></div>
-<div><h4>Negozio</h4><ul><li><a href="index.html#negozio">Tutti i planner</a></li><li><a href="index.html#pacchetti">Pacchetti</a></li><li><a href="index.html#extra">Ebook e magliette</a></li></ul></div>
+<p>Planner stampabili e fogli Excel in italiano e in inglese, semplici ed eleganti, per organizzare casa, soldi e tempo.</p></div>
+<div><h4>Negozio</h4><ul><li><a href="index.html#negozio">Tutti i planner</a></li><li><a href="index.html#pacchetti">Pacchetti</a></li><li><a href="index.html#notion">Template Notion</a></li><li><a href="index.html#extra">Ebook e magliette</a></li></ul></div>
 <div><h4>Dove comprare</h4><ul><li><a href="https://www.etsy.com/shop/OliveLaneGoods" target="_blank" rel="noopener">Etsy</a></li><li><a href="https://olivelanegoods.gumroad.com" target="_blank" rel="noopener">Gumroad</a></li><li><a href="https://www.spreadshirt.it/shop/user/olivelanegoods" target="_blank" rel="noopener">Spreadshirt</a></li><li><a href="https://www.pinterest.it/olivelanegoods/" target="_blank" rel="noopener">Pinterest</a></li></ul></div>
 <div><h4>Aiuto</h4><ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#faq">Domande frequenti</a></li><li><a href="privacy.html">Privacy e note legali</a></li></ul></div>
 </div>

@@ -152,6 +152,23 @@ dialog::backdrop{background:rgba(30,32,24,.55);backdrop-filter:blur(3px)}
 .bcard .act{display:flex;flex-wrap:wrap;gap:10px}
 @media(max-width:960px){.bund{grid-template-columns:1fr}}
 @media(max-width:560px){.bcard{grid-template-columns:1fr}.bi img{aspect-ratio:1}}
+/* v5 image system */
+.ti,.ph,.feat .pic,.bi{background:linear-gradient(160deg,#f1ece0,#e7e0cf)!important;display:flex!important;align-items:center;justify-content:center;padding:16px;box-sizing:border-box;overflow:hidden}
+.ti{aspect-ratio:1}.ph{aspect-ratio:1}.feat .pic{aspect-ratio:16/10}.bi{align-self:stretch;min-height:100%}
+.ti img,.ph img,.feat .pic>img,.bi img{width:auto!important;height:auto!important;max-width:100%;max-height:100%;aspect-ratio:auto!important;object-fit:contain!important;border-radius:10px;box-shadow:0 8px 22px rgba(43,42,37,.16)}
+.badge{left:auto!important;right:12px}
+.show .m2,.float{display:none!important}
+.show .m1{width:38%;left:-6%;bottom:-10%}
+.band>*:last-child{padding:14px 10px}
+.trust b{white-space:nowrap;font-size:.9rem}.trust div{padding:14px 14px}
+.save b,.save s{white-space:nowrap}
+.bcard{grid-template-columns:42% 1fr}
+@media(max-width:1100px){.bund{grid-template-columns:1fr}}
+@media(max-width:560px){.bcard{grid-template-columns:1fr}.bi{aspect-ratio:4/3;min-height:0}}
+.tiles{display:flex!important;flex-wrap:wrap;justify-content:center}
+.tile{flex:0 0 calc((100% - 64px)/5)}
+@media(max-width:1000px){.tile{flex-basis:calc((100% - 32px)/3)}}
+@media(max-width:600px){.tile{flex-basis:calc((100% - 16px)/2)}}
 /* duo */
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .feat{background:var(--paper);border-radius:24px;overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
@@ -199,20 +216,19 @@ footer a{color:#cfc9b9;text-decoration:none;font-size:.93rem}footer a:hover{colo
 <div class="ann"><span>Download immediato</span>·<span>Stampi a casa quante volte vuoi</span>·<span>Pagamento sicuro su Etsy e Gumroad</span></div>
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html"><img src="https://image.spreadshirtmedia.net/image-server/v1/users/216163281,width=300,height=300" alt=""><span><b>Olive Lane</b><small>GOODS</small></span></a>
-<nav><a href="index.html#negozio">Negozio</a><a href="index.html#pacchetti">Pacchetti</a><a href="index.html#come">Come funziona</a><a href="index.html#faq">Domande</a></nav>
+<nav><a href="index.html#negozio">Negozio</a><a href="index.html#pacchetti">Pacchetti</a><a href="index.html#notion">Notion</a><a href="index.html#extra">Ebook</a><a href="index.html#come">Come funziona</a><a href="index.html#faq">Domande</a></nav>
 <a class="btn" href="index.html#negozio">Scopri i planner</a>
 </div></header>
 <div class="hero"><svg class="bigleaf" viewBox="0 0 220 60" aria-hidden="true"><path d="M5 40 C60 30 140 30 215 18" stroke="currentColor" stroke-width="2" fill="none"/><g fill="currentColor"><ellipse cx="30" cy="30" rx="11" ry="4.5" transform="rotate(-35 30 30)"/><ellipse cx="45" cy="44" rx="11" ry="4.5" transform="rotate(25 45 44)"/><ellipse cx="70" cy="26" rx="11" ry="4.5" transform="rotate(-30 70 26)"/><ellipse cx="85" cy="40" rx="11" ry="4.5" transform="rotate(28 85 40)"/><ellipse cx="110" cy="22" rx="11" ry="4.5" transform="rotate(-28 110 22)"/><ellipse cx="125" cy="36" rx="11" ry="4.5" transform="rotate(25 125 36)"/><ellipse cx="150" cy="18" rx="11" ry="4.5" transform="rotate(-25 150 18)"/><ellipse cx="165" cy="32" rx="11" ry="4.5" transform="rotate(22 165 32)"/><ellipse cx="190" cy="14" rx="11" ry="4.5" transform="rotate(-20 190 14)"/><ellipse cx="203" cy="25" rx="11" ry="4.5" transform="rotate(20 203 25)"/></g></svg><div class="wrap">
 <div><svg class="branch" viewBox="0 0 220 60" aria-hidden="true"><path d="M5 40 C60 30 140 30 215 18" stroke="currentColor" stroke-width="2" fill="none"/><g fill="currentColor"><ellipse cx="30" cy="30" rx="11" ry="4.5" transform="rotate(-35 30 30)"/><ellipse cx="45" cy="44" rx="11" ry="4.5" transform="rotate(25 45 44)"/><ellipse cx="70" cy="26" rx="11" ry="4.5" transform="rotate(-30 70 26)"/><ellipse cx="85" cy="40" rx="11" ry="4.5" transform="rotate(28 85 40)"/><ellipse cx="110" cy="22" rx="11" ry="4.5" transform="rotate(-28 110 22)"/><ellipse cx="125" cy="36" rx="11" ry="4.5" transform="rotate(25 125 36)"/><ellipse cx="150" cy="18" rx="11" ry="4.5" transform="rotate(-25 150 18)"/><ellipse cx="165" cy="32" rx="11" ry="4.5" transform="rotate(22 165 32)"/><ellipse cx="190" cy="14" rx="11" ry="4.5" transform="rotate(-20 190 14)"/><ellipse cx="203" cy="25" rx="11" ry="4.5" transform="rotate(20 203 25)"/></g></svg>
 <h1>Organizza casa, soldi e tempo <em>con un foglio di carta</em></h1>
-<p class="lead">Planner stampabili e fogli Excel in italiano, con una selezione anche in inglese, curati in ogni dettaglio. Li compri, li scarichi subito e li stampi a casa tutte le volte che vuoi.</p>
-<div class="act"><a class="btn light" href="#negozio">Scopri i 20 prodotti</a><a class="btn line" href="#pacchetti">Vedi i pacchetti</a></div>
-<div class="stats"><div><b>20</b><span>planner e fogli</span></div><div><b>A4</b><span>e US Letter</span></div><div><b>2,90 €</b><span>prezzo di partenza</span></div></div>
+<p class="lead">Planner stampabili, fogli Excel, ebook e template Notion in italiano, con una selezione anche in inglese, curati in ogni dettaglio. Li compri, li scarichi subito e li stampi a casa tutte le volte che vuoi.</p>
+<div class="act"><a class="btn light" href="#negozio">Scopri i 20 planner</a><a class="btn line" href="#pacchetti">Vedi i pacchetti</a></div>
+<div class="stats"><div><b>20</b><span>planner e fogli</span></div><div><b>3</b><span>ebook</span></div><div><b>4</b><span>template Notion</span></div></div>
 </div>
 <div class="show"><div class="main"><img src="https://i.etsystatic.com/69605740/r/il/1d710c/9050445712/il_570xN.9050445712_msh0.jpg" alt="Agenda 2027 stampabile"></div>
 <div class="mini m1"><img src="https://i.etsystatic.com/69605740/r/il/0f3c76/9098358225/il_570xN.9098358225_pz4i.jpg" alt=""></div>
-<div class="mini m2"><img src="https://i.etsystatic.com/69605740/r/il/3329ac/9050523154/il_570xN.9050523154_3w4u.jpg" alt=""></div>
-<div class="float"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>Download immediato</div></div>
+</div>
 </div><svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V36c180 24 360 32 540 20S900 2 1080 8s270 32 360 36v26z" fill="currentColor"/></svg></div>
 
 <div class="wrap"><div class="trust">
@@ -294,14 +310,14 @@ footer a{color:#cfc9b9;text-decoration:none;font-size:.93rem}footer a:hover{colo
 <div class="head"><div class="orn"><svg viewBox="0 0 46 18" aria-hidden="true"><path d="M2 9h42" stroke="currentColor" stroke-width="1.4"/><g fill="currentColor"><ellipse cx="14" cy="5.5" rx="6" ry="2.6" transform="rotate(-25 14 5.5)"/><ellipse cx="23" cy="12.5" rx="6" ry="2.6" transform="rotate(25 23 12.5)"/><ellipse cx="32" cy="5.5" rx="6" ry="2.6" transform="rotate(-25 32 5.5)"/></g></svg></div><h2>Dove trovarci</h2></div>
 <div class="shops">
 <a class="shop" href="https://www.etsy.com/shop/OliveLaneGoods" target="_blank" rel="noopener"><strong>Etsy</strong><span>Tutto il catalogo, anche in inglese.</span><em>Apri il negozio →</em></a>
-<a class="shop" href="https://olivelanegoods.gumroad.com" target="_blank" rel="noopener"><strong>Gumroad</strong><span>Planner, pacchetti ed ebook con prezzi in euro.</span><em>Apri il negozio →</em></a>
+<a class="shop" href="https://olivelanegoods.gumroad.com" target="_blank" rel="noopener"><strong>Gumroad</strong><span>Planner, ebook e template Notion con prezzi in euro.</span><em>Apri il negozio →</em></a>
 <a class="shop" href="https://www.spreadshirt.it/shop/user/olivelanegoods" target="_blank" rel="noopener"><strong>Spreadshirt</strong><span>Magliette, felpe e tazze con frasi italiane.</span><em>Apri il negozio →</em></a>
 <a class="shop" href="https://www.pinterest.it/olivelanegoods/" target="_blank" rel="noopener"><strong>Pinterest</strong><span>Idee per organizzare casa e risparmiare.</span><em>Seguici →</em></a>
 </div></div></section>
 
 <section id="faq" class="rv"><div class="wrap">
 <div class="head"><div class="orn"><svg viewBox="0 0 46 18" aria-hidden="true"><path d="M2 9h42" stroke="currentColor" stroke-width="1.4"/><g fill="currentColor"><ellipse cx="14" cy="5.5" rx="6" ry="2.6" transform="rotate(-25 14 5.5)"/><ellipse cx="23" cy="12.5" rx="6" ry="2.6" transform="rotate(25 23 12.5)"/><ellipse cx="32" cy="5.5" rx="6" ry="2.6" transform="rotate(-25 32 5.5)"/></g></svg></div><h2>Domande frequenti</h2></div>
-<div class="faq"><details><summary>Come ricevo i file?</summary><p>Sono prodotti digitali: subito dopo il pagamento trovi i file da scaricare sulla piattaforma dove hai comprato (su Etsy nella sezione Acquisti, su Gumroad nella tua libreria) e ti arriva anche un’email. Non viene spedito nulla a casa.</p></details><details><summary>Che formato hanno?</summary><p>I planner da stampare sono PDF in formato A4 e US Letter. I fogli di calcolo sono file Excel che funzionano anche con Google Fogli.</p></details><details><summary>Posso stamparli più volte?</summary><p>Sì: puoi stampare tutte le copie che ti servono per uso personale, ogni mese o ogni settimana.</p></details><details><summary>Meglio Etsy o Gumroad?</summary><p>Il prodotto è lo stesso. Su Gumroad trovi quasi tutti i planner in italiano, i pacchetti e gli ebook con prezzo fisso in euro. Su Etsy c’è tutto il catalogo, compresi i prodotti in inglese.</p></details><details><summary>Come pago?</summary><p>Il pagamento avviene sulle piattaforme ufficiali (Etsy o Gumroad) con i metodi che offrono. Questo sito non raccoglie dati di pagamento.</p></details></div>
+<div class="faq"><details><summary>Come ricevo i file?</summary><p>Sono prodotti digitali: subito dopo il pagamento trovi i file da scaricare sulla piattaforma dove hai comprato (su Etsy nella sezione Acquisti, su Gumroad nella tua libreria) e ti arriva anche un’email. Non viene spedito nulla a casa.</p></details><details><summary>Che formato hanno?</summary><p>I planner da stampare sono PDF in formato A4 e US Letter. I fogli di calcolo sono file Excel che funzionano anche con Google Fogli.</p></details><details><summary>Posso stamparli più volte?</summary><p>Sì: puoi stampare tutte le copie che ti servono per uso personale, ogni mese o ogni settimana.</p></details><details><summary>Meglio Etsy o Gumroad?</summary><p>Il prodotto è lo stesso. Su Gumroad trovi quasi tutti i planner in italiano, i pacchetti, gli ebook e i template Notion con prezzo fisso in euro. Su Etsy c’è tutto il catalogo, compresi i prodotti in inglese.</p></details><details><summary>Come pago?</summary><p>Il pagamento avviene sulle piattaforme ufficiali (Etsy o Gumroad) con i metodi che offrono. Questo sito non raccoglie dati di pagamento.</p></details></div>
 <div class="cta"><svg class="bigleaf" viewBox="0 0 220 60" aria-hidden="true"><path d="M5 40 C60 30 140 30 215 18" stroke="currentColor" stroke-width="2" fill="none"/><g fill="currentColor"><ellipse cx="30" cy="30" rx="11" ry="4.5" transform="rotate(-35 30 30)"/><ellipse cx="45" cy="44" rx="11" ry="4.5" transform="rotate(25 45 44)"/><ellipse cx="70" cy="26" rx="11" ry="4.5" transform="rotate(-30 70 26)"/><ellipse cx="85" cy="40" rx="11" ry="4.5" transform="rotate(28 85 40)"/><ellipse cx="110" cy="22" rx="11" ry="4.5" transform="rotate(-28 110 22)"/><ellipse cx="125" cy="36" rx="11" ry="4.5" transform="rotate(25 125 36)"/><ellipse cx="150" cy="18" rx="11" ry="4.5" transform="rotate(-25 150 18)"/><ellipse cx="165" cy="32" rx="11" ry="4.5" transform="rotate(22 165 32)"/><ellipse cx="190" cy="14" rx="11" ry="4.5" transform="rotate(-20 190 14)"/><ellipse cx="203" cy="25" rx="11" ry="4.5" transform="rotate(20 203 25)"/></g></svg><h2>Pronto a mettere ordine?</h2><p>Scegli il tuo primo planner: lo scarichi in un minuto e lo stampi quando vuoi.</p>
 <div class="act"><a class="btn light" href="#negozio">Vai al negozio</a><a class="btn line" href="https://www.etsy.com/shop/OliveLaneGoods" target="_blank" rel="noopener">Negozio Etsy</a></div></div>
 </div></section>
