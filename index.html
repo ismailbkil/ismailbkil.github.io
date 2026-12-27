@@ -169,6 +169,11 @@ dialog::backdrop{background:rgba(30,32,24,.55);backdrop-filter:blur(3px)}
 .tile{flex:0 0 calc((100% - 64px)/5)}
 @media(max-width:1000px){.tile{flex-basis:calc((100% - 32px)/3)}}
 @media(max-width:600px){.tile{flex-basis:calc((100% - 16px)/2)}}
+
+@media(max-width:700px){.ann span:not(:first-child),.ann{font-size:.78rem}.ann span:nth-child(n+3){display:none}.ann{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+@media(max-width:480px){.ann span:nth-child(n+2){display:none}.ann{font-size:0}.ann span{font-size:.8rem}}
+@media(max-width:560px){.ti,.ph,.feat .pic{padding:8px!important}.ti img,.ph img,.feat .pic>img{border-radius:6px}.grid .cf{flex-direction:column;align-items:flex-start;gap:2px}.grid .lnk{padding:4px 0}}
+html,body{overflow-x:clip}
 /* duo */
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .feat{background:var(--paper);border-radius:24px;overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
